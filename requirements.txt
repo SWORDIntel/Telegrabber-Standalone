@@ -1,0 +1,14 @@
+telethon
+python-dotenv
+aiohttp
+python-socketio
+redis
+sentence-transformers
+numpy
+scipy
+openai
+python-multipart
+uvicorn
+fastapi
+websockets
+asyncio-mqtt
