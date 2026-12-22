@@ -99,4 +99,4 @@ docker run -p 8080:8080 --env-file .env.telegram telegrabber
 
 ## License
 
-MIT License - see LICENSE file for details
+SWORD-owned original source in this distribution is provided under the [SWORD Restricted Source Licence v1.2 (SRSL-1.2)](LICENSE). Valid licence grants for previously distributed copies remain unchanged. Third-party components retain their respective licences.
